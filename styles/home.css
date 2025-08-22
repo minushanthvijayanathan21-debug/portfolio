@@ -1,0 +1,72 @@
+.hero {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: #f4f4f4;
+}
+
+.skills {
+  padding: 2rem;
+  text-align: center;
+}
+
+.skill-list {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.skill-list span {
+  background: #333;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+}
+
+.hero {
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: white;
+  padding: 6rem 2rem;
+  text-align: center;
+  animation: fadeIn 1s ease-in-out;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.skill-list span {
+  background: white;
+  color: var(--primary);
+  border: 2px solid var(--primary);
+  transition: all 0.3s;
+}
+.skill-list span:hover {
+  background: var(--primary);
+  color: white;
+  transform: scale(1.05);
+}
+
+.profile-icon-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.profile-icon {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+  padding: 0;
+  margin: 0;
+}
+
+.profile-icon:hover {
+  transform: scale(1.1);
+}
+
+.dark-mode .profile-icon {
+  border-color: var(--accent);
+}

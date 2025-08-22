@@ -1,0 +1,33 @@
+.blog-posts {
+  padding: 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.blog-posts article {
+  margin-bottom: 2rem;
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+.blog-posts a {
+  color: #0066cc;
+  text-decoration: none;
+}
+
+.blog-posts a:hover {
+  text-decoration: underline;
+}
+
+.blog-posts article {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.blog-posts article:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.container{
+  flex: 1;
+}
